@@ -8,10 +8,33 @@
 
 Create database 제목; 
 use 제목
+
 create table 테이블이름(
     -> id int(11) not null auto_increment, 
     -> 제목 데이터타입(100) not null,
     -> primary key (id));
 
 > Read
-> 
+
+* show databases; 데이터베이스를 표시
+* show table; 테이블을 표시
+* desc 제목; 구성요소로표시
+* select * from 제목; 
+
+* select id,title,created,author from topic where author='weight';
+
+| id | title | created             | author |
+|  1 | name  | 2019-02-07 21:35:01 | weight |
+
+* select id from topic where author='weight';
+
+| id |
+|  1 |
+
+*select id,title,author from topic where author="lin" order by id desc;
+
+| id | title | author |
+|  5 | sleep | lin    |
+|  4 | sleep | lin    |
+|  2 | shi   | lin    |
+
