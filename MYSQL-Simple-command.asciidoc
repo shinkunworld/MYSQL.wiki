@@ -38,3 +38,23 @@ create table 테이블이름(
 |  4 | sleep | lin    |
 |  2 | shi   | lin    |
 
+> Update
+
+* update topic set description="hi",title='seon' where id=3; 
+(where을 넣지않으면 전부 변경되므로 주의)
+
+* alter table (테이블이름) change (기존이름) (새로운이름) varchar(10);      column 수정방법
+
+* alter table (테이블이름명 ) modify column (컬럼명) (컬럼타입) not null; null변경방법
+
+* ALTER TABLE `테이블명` ADD `새컬럼명` 자료형 FIRST
+
+* ALTER TABLE `테이블명` ADD `새컬럼명` 자료형 AFTER `앞컬럼명`
+
+> Delete
+
+* delete from topic where id =5;
+
+* drop datebase
+
+* drop table
