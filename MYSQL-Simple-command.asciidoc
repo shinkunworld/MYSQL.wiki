@@ -12,6 +12,17 @@ create table 테이블이름(
     -> 제목 데이터타입(100) not null,
     -> primary key (id));
 
+> Insert
+
+* 복수데이터 타입.
+INSERT INTO testtable (subject, content)
+VALUES
+('sub1','con1'),
+('sub2','con2'),
+('sub3','con3');
+
+
+
 > Read
 
 * show databases; 데이터베이스를 표시
